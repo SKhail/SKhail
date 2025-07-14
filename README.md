@@ -8,7 +8,7 @@
  ## 🚀 Software Engineer | MSc Computer Science (AI)  
 
  💻  Hi, I'm Said! I'm passionate about building **scalable and efficient software** solutions<br/>
- 🌱  I've explored various fields within the tech industry, but **Software Engineering & AI** truly excite me. <br/>
+ 🌱  I've explored various fields within the tech industry, but **AI** truly excite me. <br/>
  📌  Currently working on: Developing an AI-powered application set to launch in late 2025, integrating cutting-edge technologies <br/>
  🙌🏿  Join me as I share my experiences and insights along the way! <br/> 
 
