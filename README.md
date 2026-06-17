@@ -14,7 +14,7 @@
 
  
 
- 🕸️ <a href="http://sk-codes.com/" target="_blank">Come check my website!</a> 🕸️
+ 🕸️ <a href="https://sk-porfolio.netlify.app/" target="_blank">Come check my website!</a> 🕸️
 
 
 # 📊 GitHub Stats
