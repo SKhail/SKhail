@@ -17,13 +17,6 @@
  🕸️ <a href="https://sk-porfolio.netlify.app/" target="_blank">Come check my website!</a> 🕸️
 
 
-# 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SKhail&theme=dark&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" width="48%" />
-  
-</div>
-
 #  💻 Tech Stack
 
 ![edX](https://img.shields.io/badge/edX-%2302262B.svg?style=for-the-badge&logo=edX&logoColor=white)
