@@ -2,8 +2,6 @@
 
 # Hi, I'm Said 👋🏿
 
-**MSc Computer Science with Artificial Intelligence | Software Developer | Applied AI**
-
 Building practical AI solutions through software engineering, machine learning and intelligent automation.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://sk-porfolio.netlify.app/)
