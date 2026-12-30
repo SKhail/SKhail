@@ -54,5 +54,3 @@ Building practical AI solutions through software engineering, machine learning a
 
 Developing a local AI agent with conversational context, LLM tool calling, multi-tool execution and execution safeguards.
 
-## 🌱 Currently Learning
-mory and production AI engineering.
